@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <img src="./images/logo.svg" alt="logo" class="logo">
+            <h2><span>WE'RE</span><br>COMING <br> SOON</h2>
+            <p>Hello fellow shoppers! We're currently building our new fashion store. Add your email below to stay up-to-date with announcements and our launch deals.</p>
+            <form class="input" novalidate>
+                <input type="email" placeholder="Email Address">
+                <button class="arrow" type="submit">
+                    <img src="./images/icon-arrow.svg" alt="submit">
+                </button>
+                <img class="error hide" src="./images/icon-error.svg" alt="error icon">
+                <p class="hide">Please provide a valid email</p>
+            </form>
+        </div>
+        <picture>
+            <source media="(max-width: 768px)" srcset="./images/hero-mobile.jpg" >
+            <img class="hero" src="./images/hero-desktop.jpg" alt="hero image">
+        </picture>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
